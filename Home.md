@@ -8,6 +8,7 @@ IMPORTANT: KEEP CONSTANT DOCUMENTATION IN ORDER TO MAKE THE HALF WEEK OF PAPER W
            - Metrics 
            
 Prospective Schedule
+
 (3/12 - 3/18): 
   1. Define our Actions, Observations, Rewards for Petris 
   2. Design our environment in either python or tensorflow  
